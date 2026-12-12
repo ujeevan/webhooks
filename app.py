@@ -6,8 +6,8 @@ def add(a, b):
 def main():
     print("Hello, Welcome to Python!")
 
-    a = 90
-    b = 70
+    a = 10
+    b = 20
 
     print("The sum is:", add(a, b))
     print("Python application executed successfully!")
